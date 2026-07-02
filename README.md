@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Matyas 👋
 
-<!--
-**HorvathMatyas2001/HorvathMatyas2001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend developer (React/TypeScript) with an M.Sc. in Applied Informatics, focused on **Information Systems Security**, from STU FEI (Slovak University of Technology, Bratislava).
 
-Here are some ideas to get you started:
+- Ing. (M.Sc. equiv.), Applied Informatics — Information Systems Security @ STU FEI
+- 2 years as a Frontend Developer (working student) @ Siemens Healthineers, building React applications
+- Comfortable across frontend and beyond — from web apps to desktop tools and games
+- European Computer Driving Licence (ECDL)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech I work with
+
+**Frontend:** React · TypeScript · JavaScript · HTML
+
+**Also familiar with:** C++ · C# · Java · Python · MATLAB · MySQL · Unity
+
+## Some of my other work
+
+Outside of school and work projects here on GitHub, I also build small games and interactive projects — you can find some of them on itch.io:
+
+🎮 [matyogatyo.itch.io](https://matyogatyo.itch.io/)
+
+## Let's connect
+
+📧 horvathmatyas2001@gmail.com
